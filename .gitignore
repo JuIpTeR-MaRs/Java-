@@ -1,0 +1,18 @@
+# IDE files
+.idea/
+*.iml
+out/
+target/
+
+# Build directories
+build/
+dist/
+
+# Embedded git repositories
+ruanjiangc/demo4/
+ruanjiangc/spark/
+ruanjiangc/sparkLite/
+
+# OS files
+.DS_Store
+Thumbs.db

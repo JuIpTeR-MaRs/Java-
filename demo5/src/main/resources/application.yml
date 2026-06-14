@@ -1,0 +1,13 @@
+#静态资源的映射
+spring:
+
+  web:
+
+    resources:
+      static-locations:
+        file:C:\Users\30408\IdeaProjects\demo5\src\main\resources\backend
+  servlet:
+    multipart:
+      max-file-size: 100MB
+  mvc:
+    static-path-pattern: static-path-pattern:/backend/**

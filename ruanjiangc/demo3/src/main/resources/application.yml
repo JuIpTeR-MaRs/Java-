@@ -1,0 +1,5 @@
+spring:
+  datasource:
+    url: "jdbc:mysql://localhost:3306/springbootdata"
+    username: root
+    password: 84916325

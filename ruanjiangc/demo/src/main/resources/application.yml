@@ -1,0 +1,13 @@
+#实现redis数据库信息配置
+#spring:
+#  data:
+##    redis:
+##      host: localhost
+##      port: 6379
+##      url: redis://localhost
+spring:
+  datasource:
+      url: "jdbc:mysql://localhost:3306/springboot?\
+      characterEncoding=utf-8&serverTimezone=Asia/Shanghai"
+      username: root
+      password: 84916325

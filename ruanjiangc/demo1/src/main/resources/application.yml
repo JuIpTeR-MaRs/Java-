@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    url: "jdbc:mysql://localhost:3306/springdata"
+    username: root
+    password: 84916325
+  jpa:
+    show-sql: true
+  data:
+    redis:
+      url: localhost
+      port: 6379
+  cache:
+    type: redis
+    redis:
+      use-key-prefix: true
+      #是否开启key前缀
+      key-prefix: student_
+      cache-null-values: false
+      #是否缓存空值
+      time-to-live: 400s
+      #存活时间
